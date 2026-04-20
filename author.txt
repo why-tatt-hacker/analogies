@@ -1,0 +1,24 @@
+Implemented by Sha(ahi)d Mahomed though inspired 
+ by collaborative efforts and personal research.
+
+I intend to add a lisense and open source the
+ software I do on this page as I believe it can
+ have added benefit in society.
+
+Temporarily you may see from time to time a few
+ random tutorials though I intend to lay out 
+ the main proposed solution as I get it to 
+ adequate progressions.
+
+The source code will contain a unique lisense that
+ denotes its open source nature in terms of the 4+
+ known open source license alternatives and will
+ for better clarity be listed on it.
+
+I intend that the lisense be kept with the
+ software and acredited for the general standard 
+ purposes of licensing and respects.
+
+Otherwise all the best on your endeavors and I
+ hope this message finds you well.
+
